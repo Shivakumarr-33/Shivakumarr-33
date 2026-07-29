@@ -3,43 +3,38 @@
 ![GitHub followers](https://img.shields.io/github/followers/Shivakumarr-33?style=social)
 
 ![GitHub stars](https://img.shields.io/github/stars/Shivakumarr-33?style=social)
-# Hi 👋, I'm Shivakumar Billapati
+<h1 align="center">Hi 👋, I'm Shivakumar Billapati</h1>
 
-## 🚀 Software Engineer | Python Developer | MERN Stack Developer | AI/ML Enthusiast
-
-I am a Computer Science graduate specializing in Artificial Intelligence and Machine Learning, passionate about building scalable software, solving DSA problems, and developing AI-powered applications.
-
----
+<h3 align="center">
+Software Engineer • Python Developer • MERN Stack Developer • AI/ML Enthusiast
+</h3>
+<p align="center">
+Computer Science graduate specializing in <b>Artificial Intelligence & Machine Learning</b> with hands-on experience in <b>Python, Full-Stack Development, Computer Vision, and Machine Learning</b>. Passionate about building scalable software, solving Data Structures & Algorithms problems, and developing AI-powered applications.
+</p>
 
 ## 👨‍💻 About Me
 
 - 🎓 B.Tech Graduate in Computer Science (AI & ML)
-- 🌱 Currently Learning
-  - Data Structures & Algorithms
-  - Backend Development
-- 🎯 Actively seeking **Software Engineer**, **Python Developer**, **Backend Developer**, and **Full-Stack Developer** opportunities.
+- 💻 Solved **110+ LeetCode** problems
+- 🚀 Successfully completed a **30-Day DSA Challenge**
+- 🏆 HackerRank Certified (Problem Solving & SQL)
+- 🌱 Currently learning Backend Development and Advanced DSA
+- 🎯 Open to Software Engineer, Backend Developer, Python Developer, and AI/ML roles
 
 ---
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Shivakumarr-33&show_icons=true&theme=github_dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Shivakumarr-33&layout=compact&theme=github_dark)
 ## 💻 Coding Profiles
-
-- 🟠 LeetCode: 110+ Problems Solved
-- 🟡 HackerRank: Python, SQL & Problem Solving Certified
+- 🟠 **LeetCode:** [110+ Problems Solved](https://leetcode.com/u/shivakumar_10/)
+- 🟡 **HackerRank:** [Python, SQL & Problem Solving Certified](https://www.hackerrank.com/profile/shivakumar10)
+- 
 ## 🚀 Current Focus
-
 - Solving Data Structures & Algorithms
-- Backend Development
-- Building Full Stack Projects
-- Preparing for Software Engineer Interviews
+- Building Full-Stack Projects
+- Backend Development with Node.js & Express
+- Improving Technical Communication & Interview Skills
 
 ## 🛠 Tech Stack
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,js,react,nodejs,express,mongodb,mysql,git,github,vscode,tensorflow" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,java,c,js,html,css,react,nodejs,express,flask,mongodb,mysql,git,github,vscode,tensorflow" />
 </p>
 ### Languages
 - Python
@@ -81,20 +76,15 @@ I am a Computer Science graduate specializing in Artificial Intelligence and Mac
 
 ## 🚀 Featured Projects
 
-🎨 GAN – AI-generated human face images using TensorFlow.
-
-🎥 Face Attendance – Real-time attendance system using OpenCV and MySQL.
-
-📧 Spam Email Classifier – NLP model with Streamlit deployment.
-
-🤖 Cohere Chatbot – Flask-powered AI chatbot using Cohere API.
-
----
-
-## 📈 Coding Profiles
-
-- 💻 **LeetCode**: https://leetcode.com/u/shivakumar_10/
-- 🏆 **HackerRank**: https://www.hackerrank.com/profile/shivakumar10
+| Project | Description |
+|---------|-------------|
+| 🎨 **Generative Art using GANs** | Generated realistic human face images using TensorFlow and Keras with the CelebA dataset. |
+| 🎥 **Face-Based Attendance Management System** | Real-time attendance system using OpenCV, LBPH, Tkinter, and MySQL. |
+| 📧 **Spam Email Classification** | NLP-based spam detection using TF-IDF, Scikit-learn, and Streamlit. |
+| 🤖 **Cohere AI Chatbot** | AI-powered chatbot built with Flask, HTML, CSS, JavaScript, and the Cohere API. |
+| 🌐 **Personal Portfolio** | Responsive portfolio website showcasing my projects, skills, certifications, and contact information. |
+| ⚙️ **Backend Vendor Management API** | RESTful backend for a food delivery vendor management platform using Node.js, Express.js, MongoDB, and JWT authentication. |
+| ✅ **Login Page Test Cases** | Manual test cases for login page functionality, covering positive, negative, boundary, and validation scenarios. |
 
 ---
 
@@ -105,5 +95,26 @@ I am a Computer Science graduate specializing in Artificial Intelligence and Mac
 - 📧 **Email**: shivakumarbillapati@gmail.com
 
 ---
+## 🏆 Certifications & Achievements
 
-⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
+- 🥇 **1st Prize** – Celonis Process Mining Workshop
+- 💻 **30/30 Days DSA Challenge** Successfully completed and documented on LinkedIn
+- 🏅 **HackerRank Certified**
+  - Problem Solving (Intermediate)
+  - SQL (Basic)
+- ☁️ **Microsoft AI Azure Internship** (4 Weeks)
+- 🤖 **Google Android Developer Virtual Internship** – AICTE
+- 🧠 **Generative AI Virtual Internship** – AICTE
+- 🤖 **AI: Transformative Learning with TechSaksham** – Microsoft & Edunet Foundation
+- ☁️ **IBM** – Getting Started with Artificial Intelligence
+- 🔐 **Zscaler Zero Trust Cloud Security Virtual Internship**
+- 🐍 **Cisco Python Essentials 1**
+---
+## 📌 Highlights
+- 🏆 Multiple AI, Cloud & Programming Certifications
+- 🤖 Built AI, NLP, Computer Vision & Full-Stack Projects
+- 🌐 Developed and deployed multiple real-world applications
+
+⭐ Thanks for visiting my profile!
+
+Feel free to explore my repositories, check out my projects, or connect with me. I'm always open to learning, collaborating, and discussing software development and AI.
