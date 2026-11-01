@@ -6,16 +6,16 @@
 <h1 align="center">Hi 👋, I'm Shivakumar Billapati</h1>
 
 <h3 align="center">
-Software Engineer • Python Developer • MERN Stack Developer • AI/ML Enthusiast
+Software Developer • Python •Java • AI/ML Enthusiast
 </h3>
 <p align="center">
-Computer Science graduate specializing in <b>Artificial Intelligence & Machine Learning</b> with hands-on experience in <b>Python, Full-Stack Development, Computer Vision, and Machine Learning</b>. Passionate about building scalable software, solving Data Structures & Algorithms problems, and developing AI-powered applications.
+I'm Currently Working in Infosys as Software Developer Intern,Computer Science graduate specializing in <b>Artificial Intelligence & Machine Learning</b> with hands-on experience in <b>Python, Computer Vision, and Machine Learning</b>. Passionate about building scalable software, solving Data Structures & Algorithms problems, and developing AI-powered applications.
 </p>
 
 ## 👨‍💻 About Me
 
 - 🎓 B.Tech Graduate in Computer Science (AI & ML)
-- 💻 Solved **110+ LeetCode** problems
+- 💻 Solved **180+ LeetCode** problems
 - 🚀 Successfully completed a **30-Day DSA Challenge**
 - 🏆 HackerRank Certified (Problem Solving & SQL)
 - 🌱 Currently learning Backend Development and Advanced DSA
@@ -23,34 +23,30 @@ Computer Science graduate specializing in <b>Artificial Intelligence & Machine L
 
 ---
 ## 💻 Coding Profiles
-- 🟠 **LeetCode:** [110+ Problems Solved](https://leetcode.com/u/shivakumar_10/)
-- 🟡 **HackerRank:** [Python, SQL & Problem Solving Certified](https://www.hackerrank.com/profile/shivakumar10)
+- 🟠 **LeetCode:**(https://leetcode.com/u/shivakumar_10/)
+- 🟡 **HackerRank:** (https://www.hackerrank.com/profile/shivakumar10)
 - 
 ## 🚀 Current Focus
 - Solving Data Structures & Algorithms
 - Building Full-Stack Projects
-- Backend Development with Node.js & Express
 - Improving Technical Communication & Interview Skills
 
 ## 🛠 Tech Stack
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,java,c,js,html,css,react,nodejs,express,flask,mongodb,mysql,git,github,vscode,tensorflow" />
+<img src="https://skillicons.dev/icons?i=java,python,c,js,html,css,react,nodejs,express,flask,mongodb,mysql,git,github,vscode,tensorflow" />
 </p>
 ### Languages
-- Python
 - Java
-- JavaScript
+- Python
 - SQL
 
 ### Frontend
 - HTML5
 - CSS3
 - React.js
-- Bootstrap
 
 ### Backend
 - Node.js
-- Express.js
 - Flask
 - REST APIs
 
@@ -90,7 +86,7 @@ Computer Science graduate specializing in <b>Artificial Intelligence & Machine L
 
 ## 🌐 Connect with Me
 
-- 🌍 **Portfolio**: https://shivakumarr-33.github.io/Portfolio/
+- 🌍 **Portfolio**: https://shivakumarbillapati.vercel.app/
 - 💼 **LinkedIn**: https://www.linkedin.com/in/shiva-kumar-billapati-373a96251
 - 📧 **Email**: shivakumarbillapati@gmail.com
 
