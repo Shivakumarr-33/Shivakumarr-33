@@ -15,7 +15,7 @@ I'm Currently Working in Infosys as Software Developer Intern,Computer Science g
 ## 👨‍💻 About Me
 
 - 🎓 B.Tech Graduate in Computer Science (AI & ML)
-- 💻 Solved **180+ LeetCode** problems
+- 💻 Solved **200+ LeetCode** problems
 - 🚀 Successfully completed a **30-Day DSA Challenge**
 - 🏆 HackerRank Certified (Problem Solving & SQL)
 - 🌱 Currently learning Backend Development and Advanced DSA
